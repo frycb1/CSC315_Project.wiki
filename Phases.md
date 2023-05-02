@@ -21,4 +21,6 @@ In phase IV, we demonstrated that all the realtions in the relational schema are
 # Phase IV - Collaborative Shell
 Phase IV consists of our final submission. 
 
+[Click Here For Report](https://github.com/TCNJ-degoodj/cab-project-11/blob/main/docs/Phase%20IV_%20Final%20Report.pdf)
+
 
